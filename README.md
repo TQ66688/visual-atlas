@@ -4,12 +4,16 @@
 
 **146 幅图例 · 17 组主题 · 中英文检索 · 离线风格选择页**
 
+[下载 Visual Atlas 影片 · 1080p · 01:18](https://github.com/TQ66688/visual-atlas/releases/download/v1.0.0/visual-atlas.mp4) · [浏览 146 个图例](references/index.md) · [下载 Skill](https://github.com/TQ66688/visual-atlas/releases/latest/download/visual-atlas.zip)
+
+## 同一副耳机，三种视觉方向
+
 | [江南园林](assets/plates/V04-07.webp) | [极简主义建筑](assets/plates/V06-08.webp) | [液态金属](assets/plates/V12-03.webp) |
 |:---|:---|:---|
 | ![石桥和水面倒影](assets/plates/V04-07.webp) | ![白墙切出蓝天](assets/plates/V06-08.webp) | ![镜面曲面拉出一滴银色液体](assets/plates/V12-03.webp) |
 | **A**　耳机和倒影围出静水，雨点只落在外圈。 | **B**　窄墙开一道光缝，耳机在干燥的亮面上。 | **C**　雨线接近耳罩时向两侧分流，弯成银色外壳。 |
 
-[浏览全部图例](references/index.md) · [查看风格取舍练习](references/decisions.md) · [编排与运镜](references/editing.md) · [下载安装包](https://github.com/TQ66688/visual-atlas/releases/latest/download/visual-atlas.zip)
+[查看风格取舍练习](references/decisions.md) · [编排与运镜](references/editing.md)
 
 ## 安装
 
