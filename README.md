@@ -4,7 +4,9 @@
 
 **146 幅图例 · 17 组主题 · 中英文检索 · 离线风格选择页**
 
-[下载 Visual Atlas 影片 · 1080p · 01:18](https://github.com/TQ66688/visual-atlas/releases/download/v1.0.0/visual-atlas.mp4) · [浏览 146 个图例](references/index.md) · [下载 Skill](https://github.com/TQ66688/visual-atlas/releases/latest/download/visual-atlas.zip)
+https://github.com/user-attachments/assets/410655a7-e3de-429d-91a0-3faa3c18e8de
+
+[下载 1080p 完整影片 · 01:18](https://github.com/TQ66688/visual-atlas/releases/download/v1.0.0/visual-atlas.mp4) · [浏览 146 个图例](references/index.md) · [下载 Skill](https://github.com/TQ66688/visual-atlas/releases/latest/download/visual-atlas.zip)
 
 ## 同一副耳机，三种视觉方向
 
