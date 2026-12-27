@@ -36,6 +36,15 @@ def main():
     ap.add_argument("--json", action="store_true", help="输出 JSON 数组")
     ap.add_argument("--limit", type=int, help="最多显示几条，未指定则返回全部匹配")
     args = ap.parse_args()
+    if (not args.episode and not getattr(args, "covers", False)
+            and " ".join(args.query).strip().casefold() in
+            {"手工设计", "手工设计模式", "手工制版", "手排", "分层psd", "分层 psd", "manual design"}):
+        if args.json:
+            print(json.dumps([{"mode": "manual", "guide": "references/manual.md",
+                               "script": "scripts/manual.py"}], ensure_ascii=False))
+        else:
+            print((ROOT / "manual.md").read_text(encoding="utf-8"))
+        return
     if args.limit is not None and args.limit < 1:
         ap.error("limit 应大于零")
     items = [json.loads(s) for s in (ROOT / "catalog.jsonl").read_text(encoding="utf-8").splitlines()]

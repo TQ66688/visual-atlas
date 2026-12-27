@@ -1,11 +1,17 @@
 ---
 name: visual-atlas
-description: 用 146 个带图的视觉案例为海报、品牌、页面、图像提示词和短片分镜推荐美术方向。适合用户希望先看图选风格、混搭两种方向、辨析相近风格或把抽象感受转成具体构图与镜头时使用。Visual Atlas also supports English style lookup and offline comparison boards.
+description: 默认手工绘制和排版，支持纸张肌理、色块套印、分层 PSD 与 PNG 输出。用 146 个带图的视觉案例为海报、品牌、页面、图像提示词和短片分镜推荐美术方向。适合用户希望先看图选风格、混搭两种方向、辨析相近风格或把抽象感受转成具体构图与镜头时使用。Visual Atlas also supports English style lookup and offline comparison boards.
 ---
 
 # Visual Atlas · 视觉图鉴
 
 先明确主体、用途和用户希望观众产生的感受。保留已有文案、比例、素材和数量。遇到“安静但有压迫感”这样的描述，先找到一个能从画面验证的关系，比如“悬挑顶板遮住天空，站台只剩底部一小条”。
+
+## 手工设计（默认）
+
+- 做书封、海报、插画或包装画面时，默认自己构图、绘制和排字。先读[手工设计与分层交付](references/manual.md)。用本地路径、笔触和色版完成创作，不调用生图模型，不用生成图打底。只有用户明确要求生图时才改用相应工具。仅需要建议、提示词或分镜时，直接给所需内容。
+- 保留选款流程。用户已指定方向或让你决定时直接制作。否则按下文推荐供选择。手工模式不限定风格，风格由用户要求和图鉴决定。不得用示例换标题代替新主题的绘制。
+- 先试印和查看缩略图，再按目标尺寸交付。默认提供 PNG、分层 PSD、可改文案的工程与必要素材，用户指定其他格式时按要求调整。PSD 里的字是独立像素层。可用 `python3 scripts/manual.py --project assets/manual/flight.json --out output/flight` 验证工具。选新的输出目录，缺依赖先查手册。
 
 ## 谁来定风格
 
@@ -15,7 +21,7 @@ description: 用 146 个带图的视觉案例为海报、品牌、页面、图�
 
 ## 找到具体案例
 
-从技能目录运行，脚本仅用 Python 标准库。也可以直接查 [图文索引](references/index.md)，按编号读 [案例库](references/catalog.jsonl)。
+从技能目录运行，下列检索脚本仅用 Python 标准库。也可以直接查 [图文索引](references/index.md)，按编号读 [案例库](references/catalog.jsonl)。
 
 ```sh
 python3 scripts/find.py --list

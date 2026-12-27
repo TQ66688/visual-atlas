@@ -1,0 +1,31 @@
+{
+  "canvas": [1000,1400], "width": 1600, "paper":"ivory", "grain":8, "seed":19,
+  "title":"候鸟来信", "subtitle":"LETTERS FROM THE NORTH",
+  "palette": {"sun":"#ef4f31","ink":"#151d2b","ivory":"#f8eccf","blue":"#277174"},
+  "layers":[
+    {"name":"Vermilion sun","type":"shapes","roughness":0.64,"grain":12,"objects":[
+      {"type":"ellipse","points":[332,225,1096,989],"color":"sun"}]},
+    {"name":"Hills","type":"shapes","roughness":1.5,"grain":12,"objects":[
+      {"type":"polygon","points":[0,788,153,860,362,873,475,918,637,885,791,936,1020,801,1020,1420,0,1420],"color":"blue"},
+      {"type":"polygon","points":[0,973,235,1006,519,1010,675,976,1010,1007,1010,1420,0,1420],"color":"ink"}]},
+    {"name":"Tailwind","type":"shapes","roughness":0.45,"grain":6,"objects":[
+      {"type":"line","weight":2,"points":[-50,852,482,702],"color":"ink"},
+      {"type":"line","weight":2,"points":[-50,873,375,740],"color":"ink"},
+      {"type":"line","weight":3,"points":[-50,950,286,810],"color":"ivory"}]},
+    {"name":"Wing","type":"shapes","roughness":0.48,"grain":7,"objects":[
+      {"type":"polygon","points":[-25,335,178,366,352,416,431,451,583,652,481,712,357,629,233,585,336,595,175,520,271,538,84,452,180,477,32,388,123,414],"color":"ink"},
+      {"type":"polygon","points":[454,707,571,452,913,80,881,199,828,287,868,248,791,392,836,358,725,515,777,486,591,711],"color":"ink"}]},
+    {"name":"Swift","type":"shapes","roughness":0.44,"grain":8,"objects":[
+      {"type":"polygon","points":[56,861,325,726,467,662,629,633,684,605,739,599,768,611,860,605,823,627,769,633,724,654,625,715,530,758,406,764,353,752,185,817,282,747],"color":"ivory"},
+      {"type":"polygon","points":[272,784,375,752,489,750,590,720,507,768,393,764],"color":"ink"},
+      {"type":"ellipse","points":[717,614,730,626],"color":"ink"},
+      {"type":"polygon","points":[773,611,860,605,819,625,767,635],"color":"ink"},
+      {"type":"polygon","points":[276,753,393,686,309,752,39,867],"color":"ink"}]},
+    {"name":"Distant birds","type":"shapes","roughness":0.25,"grain":3,"objects":[
+      {"type":"polygon","points":[85,598,153,624,208,573,155,640],"color":"ink"},
+      {"type":"polygon","points":[11,706,58,717,91,684,60,729],"color":"ink"},
+      {"type":"polygon","points":[222,661,259,671,293,639,261,681],"color":"ink"}]},
+    {"name":"Title","type":"text","field":"title","box":[68,1080,867,153],"align":"start","tracking":0.08,"color":"ivory"},
+    {"name":"Subtitle","type":"text","field":"subtitle","box":[78,1272,837,27],"align":"start","tracking":0.25,"color":"ivory"}
+  ]
+}

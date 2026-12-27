@@ -1,4 +1,4 @@
 interface:
   display_name: "Visual Atlas · 视觉图鉴"
-  short_description: "用 146 幅图例比较风格，选定或混搭后制作海报、图像提示词和短片分镜"
+  short_description: "用 146 幅图例选风格，默认手工绘制与排版，交付 PNG、分层 PSD 和改字工程"
   default_prompt: "用 $visual-atlas 为雨夜书店海报推荐三个带图的方向，说明区别，等我选好再制作。"

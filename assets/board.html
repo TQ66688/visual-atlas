@@ -56,7 +56,7 @@ $('done').onclick=()=>$('fallback').close();
 $('copy').onclick=async()=>{
   const [a,b]=chosen.map(i=>options[i]);if(!a)return;
   const note=x=>x.key+'「'+x.zh+'」('+x.id+')，'+x.idea;
-  const message=['请用 $visual-atlas 完成以下需求。',brief,'主风格选 '+note(a),b?'辅助风格选 '+note(b)+' 以主风格决定整体构图或节奏，辅助风格只取一处兼容的特征。':'','保留原要求，按选定方向直接制作。'].filter(Boolean).join('\n');
+  const message=['请用 $visual-atlas 完成以下需求。',brief,'主风格选 '+note(a),b?'辅助风格选 '+note(b)+' 以主风格决定整体构图或节奏，辅助风格只取一处兼容的特征。':'','保留原要求，按选定方向直接制作。若为平面成稿，默认手工绘制与排版，遵循已指定的工具和交付格式。'].filter(Boolean).join('\n');
   try{await navigator.clipboard.writeText(message);$('status').textContent='已复制，可粘贴到对话中。'}
   catch{$('text').value=message;$('fallback').showModal();$('text').focus();$('text').select()}
 };

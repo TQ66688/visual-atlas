@@ -1,0 +1,19 @@
+{
+  "canvas": [1000,1400], "width": 1600, "seed": 31, "paper": "paper", "grain": 11,
+  "title": "末班车进山", "subtitle": "THE LAST TRAIN HOME",
+  "palette": {
+    "paper":"#ec813b", "sun":"#ffe9aa", "distant":"#ce6539", "slate":"#758c86",
+    "pines":"#356365", "deep":"#1c4248", "ink":"#09242c", "scarlet":"#ef3c18", "light":"#fff5c4"
+  },
+  "layers": [
+    {"name":"Sun","type":"rail","part":"sun","grain":10,"roughness":0.27},
+    {"name":"Distant peaks","type":"rail","part":"peaks","grain":14,"roughness":0.65},
+    {"name":"River","type":"rail","part":"valley","grain":12,"roughness":0.78},
+    {"name":"Viaduct","type":"rail","part":"bridge","grain":7,"roughness":0.23},
+    {"name":"Night train","type":"rail","part":"train","grain":7,"roughness":0.10},
+    {"name":"Pines","type":"rail","part":"woods","grain":7,"roughness":0.45},
+    {"name":"Flock","type":"rail","part":"flock","roughness":0.19},
+    {"name":"Title","type":"text","field":"title","box":[90,89,94,445],"color":"ink","tracking":0.11,"vertical":true,"align":"start","grain":3},
+    {"name":"Subtitle","type":"text","field":"subtitle","box":[204,98,20,398],"color":"ink","sideways":true,"align":"start","tracking":0.19}
+  ]
+}

@@ -2,11 +2,30 @@
 
 给 Codex 的视觉创作技能。输入一个题目，先用图例比较几个方向，选定后再做海报、图像提示词、界面方案或短片分镜。
 
-**146 幅图例 · 17 组主题 · 中英文检索 · 离线风格选择页**
+**146 幅图例 · 17 组主题 · 看图选风格 · 手工绘制 · 分层 PSD**
 
 https://github.com/user-attachments/assets/410655a7-e3de-429d-91a0-3faa3c18e8de
 
 [下载 1080p 完整影片 · 01:18](https://github.com/TQ66688/visual-atlas/releases/download/v1.0.0/visual-atlas.mp4) · [浏览 146 个图例](references/index.md) · [下载 Skill](https://github.com/TQ66688/visual-atlas/releases/latest/download/visual-atlas.zip)
+
+## 手工设计
+
+默认用本地绘制和排版工具制作书封、海报和插画。可以先看风格再选，也可以直接交给技能构图。下面两张样稿都由包里的绘制脚本和工程完成，全程无需生图模型或 API 密钥。
+
+| [末班车进山](assets/manual/rail.json) | [候鸟来信](assets/manual/flight.json) |
+|:---:|:---:|
+| ![夕阳下的列车从山谷上驶过](assets/manual/rail.jpg) | ![候鸟掠过红日和山岭](assets/manual/flight.jpg) |
+| 竖排书名与远峰错开，列车和桥洞分别成层。 | 翅膀用剪影和切口造型，书名留在底部深色区域。 |
+
+> 用 $visual-atlas 手工设计一张《夜间花市》的书封，画幅 5∶7。构图你定，直接做。给我 PNG、分层 PSD 和改字工程。
+
+想先试改一版，可以用下面的命令。需安装 uv 和支持中文的字体，首次准备依赖可能需要联网。也支持独立 Python 环境，见[手工设计与换稿](references/manual.md)。
+
+```sh
+uv run scripts/manual.py --project assets/manual/flight.json --title '南风快递' --subtitle SOUTHBOUND --width 1200 --out output/south
+```
+
+打开输出目录里的 `cover.png` 看成图，`proof.png` 看彩色与灰度小图。PSD 保留独立的像素层，改字可编辑 `project.json` 再导出到新目录。自行绘制的透明素材也能分层导入。
 
 ## 同一副耳机，三种视觉方向
 
@@ -39,7 +58,7 @@ git clone https://github.com/TQ66688/visual-atlas.git "${CODEX_HOME:-$HOME/.code
 
 ## 独立使用工具
 
-在仓库根目录运行。工具使用 Python 3.9+ 标准库，可以离线工作。生成图片或渲染视频需要当前环境提供相应工具。
+在仓库根目录运行。下面三个工具仅需 Python 3.9+ 标准库。手工制版另用 Pillow 和 NumPy。
 
 ```sh
 # 查找包含两个线索的案例
@@ -59,13 +78,13 @@ python3 scripts/timing.py V12 --seconds 18 --fps 24 --reveal
 
 - [SKILL.md](SKILL.md) 说明如何推荐风格、处理选择与混搭。
 - [案例数据](references/catalog.jsonl) 每行一条。按 `id` 关联 `assets/plates/<ID>.webp`，`seen` 记录画面线索，`use` 提供制作动作，`avoid` 指出易混点。
-- 图例为 AI 生成的视觉练习。画家、建筑与地域名称用于检索和比较，图例不能当作艺术家原作或历史资料。
+- 原有 146 幅图例为 AI 生成的视觉练习。画家、建筑与地域名称用于检索和比较，图例不能当作艺术家原作或历史资料。
 - 欢迎通过 Issue 或 Pull Request 提交改进。修改后可运行 `python3 -B -m unittest discover -s tests -v` 检查图文对应、检索、选项与时序。
 
 ## English quick start
 
 Visual Atlas is a Codex skill for visual direction. Compare 146 illustrated studies across 17 themes, pick a primary style, and optionally borrow one trait from a second choice. The guide and notes are in Chinese, with English names and search terms.
 
-Clone the repository into your Codex skills directory as `visual-atlas`. In a new conversation, try “Use $visual-atlas to suggest three illustrated directions for a quiet night train poster. Wait for my choice.” The offline Python tools support catalog search, a self-contained HTML picker and frame-accurate cut lists. Media generation depends on the tools available in your session.
+Clone the repository into your Codex skills directory as `visual-atlas`. In a new conversation, try “Use $visual-atlas to suggest three illustrated directions for a quiet night train poster. Wait for my choice.” The offline Python tools support catalog search, a self-contained HTML picker and frame-accurate cut lists. Manual design is the default for covers, posters and illustration. The local renderer uses Pillow and NumPy to export a PNG, a grayscale proof, a layered PSD with raster text and an editable JSON project. For an English example run `uv run scripts/manual.py --title DUSK --subtitle "LAST TRAIN" --out output/dusk`.
 
 [MIT License](LICENSE)
